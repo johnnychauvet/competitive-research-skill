@@ -1,4 +1,4 @@
-# competitive-research — Claude Code Skill
+# Competitive Research — Claude Code Skill
 
 A Claude Code skill that runs a full competitive research sprint in one command. Drop it into any project and go.
 
